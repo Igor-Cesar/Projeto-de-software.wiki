@@ -4,6 +4,6 @@ A principal ideia do nosso projeto a ser descrito é diminuir a demora e aumenta
 
 Com isso, a ideia central aqui é ter um site em que vários técnicos se coloquem a disposição com uma descrição de quais equipamentos eles podem consertar mediante a um valor que eles decidem, caso o cliente se interesse, ele pode solicitar o serviço e se comunicar com o profissional para combinar a melhor forma de solucionar o problema
 
-Diagrama de Caso de Uso: "Clique aqui":https://imgur.com/a/80MGOex"
+Diagrama de Caso de Uso: "Clique aqui":https://imgur.com/a/80MGOex
 
 Especificação do Cenário: "Clique aqui":https://drive.google.com/file/d/1zuFT7k1WigaNlSkQN6HUSYvyOjg_d5kI/view?usp=sharing
