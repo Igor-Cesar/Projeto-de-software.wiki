@@ -5,5 +5,3 @@ Com isso, a ideia central aqui é ter um site em que vários técnicos se coloqu
 Diagrama de Caso de Uso: "Clique aqui":https://imgur.com/a/80MGOex
 
 Especificação do Cenário: "Clique aqui":https://drive.google.com/file/d/1vXMKaJzNlgGHG5AKy69cmQKuJNlviku5/view?usp=sharing
-
-Vídeo do projeto: "Clique aqui":https://www.youtube.com/watch?v=sHGdSiJx-b4
