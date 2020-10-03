@@ -1,1 +1,1 @@
-Diagrama de Caso de Uso: "Clique aqui":https://imgur.com/a/80MGOex
+![](https://imgur.com/a/tLXD41H)
