@@ -1,1 +1,1 @@
-![https://imgur.com/a/tLXD41H](https://imgur.com/a/tLXD41H)
+[Diagrama de caso de uso](https://imgur.com/a/tLXD41H)
