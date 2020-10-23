@@ -3,6 +3,7 @@ Nesta etapa do projeto foi realizada a implementação de um diagrama de classes
 As classes utilizadas foram as essenciais para o funcionamento do sistema, as quais foram decididas após tirarmos as classes irrelevantes ou redundantes dentre todas as possíveis classes
 
 Para a etapa definimos este protótipo como sendo o mais correto: [Clique aqui](https://imgur.com/PHhNCoe)
+
 Também elaboramos um pequeno dicionário explicando algumas classes, considerando a classe Solicitação como sendo a principal
 
 - Cliente: 
